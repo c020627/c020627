@@ -47,7 +47,7 @@
 | Merged | `xuzhougeng/wisp-science` (1.1k stars) | [#932](https://github.com/xuzhougeng/wisp-science/pull/932) | Support MCP Apps App→Server tool calls (serverTools / tools/call, #773) |
 
 <p align="center">
-<sub>324 merged · 29 in review · 73 closed — 31 repositories, 426 PRs · updated 2026-12-17</sub>
+<sub>324 merged · 29 in review · 73 closed — 31 repositories, 426 PRs · updated 2026-12-18</sub>
 </p>
 
 <!-- OSS_CONTRIBUTIONS:END -->
